@@ -7,7 +7,7 @@ Welcome to the akashic trials.
 # Pages
 
 * [The Basics](https://github.com/helpwahttodo/akashic-trials-or-something-/wiki/The-Basics)
-* Familiarity
+* [Familiarity](https://github.com/helpwahttodo/akashic-trials-or-something-/wiki/Trials-of-Familiarity)
 * 
 
 ***
