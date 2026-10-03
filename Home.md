@@ -1,14 +1,29 @@
 Welcome to the akashic trials.
 
+### how does ?
 
-# h1
-## h2
-### h3
-**12**
-_12
+
 ***
-_
+
+### The basics
+* The staff
+* The stack
+* Iotas
+* Patterns
+* Useful items
+
+***
+
+### Familiarity
+
+* 
+
+
 <details> 
   <summary>test readon</summary>
+   <details> 
+  <summary>test readon</summary>
    yes
+</details>
+
 </details>
