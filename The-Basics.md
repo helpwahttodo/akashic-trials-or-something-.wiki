@@ -1,5 +1,5 @@
-### * The staff
-### * The stack
-### * Iotas
-### * Patterns
-### * Useful items
+### The staff
+### The stack
+### Iotas
+### Patterns
+### Useful items
