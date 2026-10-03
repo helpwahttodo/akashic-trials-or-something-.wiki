@@ -2,17 +2,8 @@ Welcome to the akashic trials.
 
 ### how does ?
 
+### [The Basics](https://github.com/helpwahttodo/akashic-trials-or-something-/wiki/The-Basics)
 
-***
-
-### The basics
-* The staff
-* The stack
-* Iotas
-* Patterns
-* Useful items
-
-***
 
 ### Familiarity
 
