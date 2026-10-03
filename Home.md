@@ -5,11 +5,12 @@ Welcome to the akashic trials.
 
 ***
 # Pages
+
 * [The Basics](https://github.com/helpwahttodo/akashic-trials-or-something-/wiki/The-Basics)
 * Familiarity
-
 * 
 
+***
 
 <details> 
   <summary>test readon</summary>
