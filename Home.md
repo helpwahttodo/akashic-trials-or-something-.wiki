@@ -4,7 +4,7 @@ Welcome to the akashic trials.
 
 
 ***
-### Pages
+### Table of contents
 
 * [The Basics](https://github.com/helpwahttodo/akashic-trials-or-something-/wiki/The-Basics)
 * [Familiarity](https://github.com/helpwahttodo/akashic-trials-or-something-/wiki/Trials-of-Familiarity)
