@@ -4,15 +4,17 @@ The Trials of Familiarity are for cultivating familiarity with the patterns of n
 
 ***
 
-# simple beginnings 
+# Simple Beginnings 
 
 ## Hello World
 goals n stuff
 
-### Introducing yourself
-
-<details> 
+<h4> Introducing yourself </h4>
+<h5><details> 
   <summary>Readings</summary>
+
 [Basic Patterns](https://hexcasting.hexxy.media/v/latest/1.18/en_us/#patterns/basics)
-<\details> 
+</details></h5>
 things
+
+### conjurings
