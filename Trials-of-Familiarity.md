@@ -12,8 +12,7 @@ goals n stuff
 <h3> Introducing yourself </h3>
 <small><details> 
   <summary>Readings</summary>
-
-[Basic Patterns](https://hexcasting.hexxy.media/v/latest/1.18/en_us/#patterns/basics)
+<a href="https://hexcasting.hexxy.media/v/latest/1.18/en_us/#patterns/basics" target="_blank">Basic Patterns</a>
 </details></small>
 
 things
