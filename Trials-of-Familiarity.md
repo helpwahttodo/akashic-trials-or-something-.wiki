@@ -10,5 +10,9 @@ The Trials of Familiarity are for cultivating familiarity with the patterns of n
 goals n stuff
 
 ### Introducing yourself
-Readings
-[Basic Patterns] (https://hexcasting.hexxy.media/v/latest/1.18/en_us/#patterns/basics)
+
+<details> 
+  <summary>Readings</summary>
+[Basic Patterns](https://hexcasting.hexxy.media/v/latest/1.18/en_us/#patterns/basics)
+<\details> 
+things
