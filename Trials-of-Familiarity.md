@@ -4,6 +4,17 @@ The Trials of Familiarity are for cultivating familiarity with the patterns of n
 ***
 
 # Awareness
+## simple beginings 
+
+### hello world
+challenge
+goal
+reading
+hint
+hint
+***
+### conjurings
+
 
 
 # Rumination 
