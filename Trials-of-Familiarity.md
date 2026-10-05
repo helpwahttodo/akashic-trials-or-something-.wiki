@@ -9,12 +9,13 @@ The Trials of Familiarity are for cultivating familiarity with the patterns of n
 ## Hello World
 goals n stuff
 
-<h4> Introducing yourself </h4>
-<h5><details> 
+<h3> Introducing yourself </h3>
+<small><details> 
   <summary>Readings</summary>
 
 [Basic Patterns](https://hexcasting.hexxy.media/v/latest/1.18/en_us/#patterns/basics)
-</details></h5>
+</details></small>
+
 things
 
 ### conjurings
