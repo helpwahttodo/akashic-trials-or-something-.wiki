@@ -14,9 +14,10 @@ Welcome to the akashic trials.
 
 <details> 
   <summary>test readon</summary>
+</details>
+t
    <details> 
   <summary>test readon</summary>
    yes
 </details>
-
-</details>
+thign
