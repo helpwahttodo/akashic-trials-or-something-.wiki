@@ -1,29 +1,14 @@
+
 ## Purpose
 The Trials of Familiarity are for cultivating familiarity with the patterns of nature. They are to provide the most basic of building blocks. and stuff.
 
 ***
 
-# Awareness
-## simple beginings 
+# simple beginnings 
 
-### hello world
+## Hello World
+goals n stuff
 
-
-#### test
-
-test
-
-#### te
-<h5> test </h5>
-
-***
-### conjurings
-
-
-
-# Rumination 
-
-
-# Understanding
-
-# Consciousness
+### Introducing yourself
+Readings
+[Basic Patterns] (https://hexcasting.hexxy.media/v/latest/1.18/en_us/#patterns/basics)
