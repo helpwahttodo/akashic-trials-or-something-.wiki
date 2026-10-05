@@ -7,11 +7,15 @@ The Trials of Familiarity are for cultivating familiarity with the patterns of n
 ## simple beginings 
 
 ### hello world
-challenge
-goal
-reading
-hint
-hint
+
+
+#### test
+
+test
+
+#### te
+<h5> test </h5>
+
 ***
 ### conjurings
 
